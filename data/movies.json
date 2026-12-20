@@ -1,0 +1,56 @@
+[
+  {
+    "id": "a1234567-1234-4123-8123-123456789001",
+    "title": "Titanic",
+    "genre": "Romance",
+    "year": 1997,
+    "rating": 9.5,
+    "createdAt": "2026-12-20T04:00:00.000Z",
+    "updatedAt": "2026-12-20T04:00:00.000Z"
+  },
+  {
+    "id": "b1234567-1234-4123-8123-123456789002",
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 9.8,
+    "createdAt": "2026-12-20T04:01:00.000Z",
+    "updatedAt": "2026-12-20T04:01:00.000Z"
+  },
+  {
+    "id": "c1234567-1234-4123-8123-123456789003",
+    "title": "The Notebook",
+    "genre": "Romance",
+    "year": 2004,
+    "rating": 8.9,
+    "createdAt": "2026-12-20T04:02:00.000Z",
+    "updatedAt": "2026-12-20T04:02:00.000Z"
+  },
+  {
+    "id": "d1234567-1234-4123-8123-123456789004",
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 9.4,
+    "createdAt": "2026-12-20T04:03:00.000Z",
+    "updatedAt": "2026-12-20T04:03:00.000Z"
+  },
+  {
+    "id": "e1234567-1234-4123-8123-123456789005",
+    "title": "Home Alone",
+    "genre": "Comedy",
+    "year": 1990,
+    "rating": 8.7,
+    "createdAt": "2026-12-20T04:04:00.000Z",
+    "updatedAt": "2026-12-20T04:04:00.000Z"
+  },
+  {
+    "id": "f1234567-1234-4123-8123-123456789006",
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "year": 2013,
+    "rating": 8.5,
+    "createdAt": "2026-12-20T04:05:00.000Z",
+    "updatedAt": "2026-12-20T04:05:00.000Z"
+  }
+]
