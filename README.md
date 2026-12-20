@@ -177,3 +177,7 @@ The Postman collection contains 11 requests:
 
 The collection is located in the postman folder.
 
+## AI Usage Statement
+None
+
+
